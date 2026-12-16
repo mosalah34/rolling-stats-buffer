@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rolling-stats-buffer"
+version = "0.1.0"
+description = "A fixed-capacity window with running mean, variance and range, plus an EWMA"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["rolling_stats"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
